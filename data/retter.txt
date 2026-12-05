@@ -1,4 +1,5 @@
 retter;key;type
+boller i karry;boller_i_karry_opskr;gris
 Brændende kærlighed;braendende_kaerlighed_opskr;gris
 Burger;burger_opskr;okse|gris
 Carbonara;carbonara_opskr;gris
