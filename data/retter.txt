@@ -11,8 +11,10 @@ Fiskefrikadeller;fiskefrikadeller_opskr;fisk
 Frikadeller;frikadeller_opskr;gris
 Fyldte peberfrugter;fyldtepeberfrugter_opskr;okse
 Gullasch;gullasch_opskr;okse
+hotdog;hotdog_opskr;gris
 Kartoffel-porre suppe;kartoffel_porre_suppe_opskr;gris
 Kyllingebowl;kyllingebowl_opskr;kylling
+kyllingelår;kyllingelaar_opskr;kylling
 Kyllingespyd;kyllingespyd_opsk;kylling
 Lasagne;lasagne_opskr;kylling
 Lasagne okse;lasagne_okse_opskr;okse
