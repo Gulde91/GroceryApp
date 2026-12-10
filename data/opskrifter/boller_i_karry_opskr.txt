@@ -1,4 +1,4 @@
-boller i karry;maengde;enhed;kat_1;kat_2
+Boller i karry;maengde;enhed;kat_1;kat_2
 hakket kalv og svin;100;gram;kød;
 løg;1;stk;frugt og grønt;
 æg;0.25;stk;mejeri;
