@@ -1,0 +1,7 @@
+hotdog;maengde;enhed;kat_1;kat_2
+pølser;1;stk;køl;
+pølsebrød;1;stk;konserves;brød
+ristet løg;30;gram;konserves;
+ketchup;30;gram;konserves;
+remoulade;30;gram;konserves;
+remoulade;30;gram;konserves;

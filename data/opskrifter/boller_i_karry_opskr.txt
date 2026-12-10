@@ -1,0 +1,12 @@
+boller i karry;maengde;enhed;kat_1;kat_2
+hakket kalv og svin;100;gram;kød;
+løg;1;stk;frugt og grønt;
+æg;0.25;stk;mejeri;
+hvedemel;1.5;spsk;konserves;mel
+skummetmælk;0.88;dl;mejeri;mælk
+hønsefondbouillon;1;stk;konserves;krydderi
+smør;1;spsk;mejeri;
+karry;1;tsk;konserves;krydderi
+gurkemeje;0.5;tsk;konserves;krydderi
+citronsaft (tilbehør);1;stk;konserves;
+sukker;0.5;tsk;konserves;
